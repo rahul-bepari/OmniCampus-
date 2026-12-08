@@ -1,0 +1,23 @@
+name: omnicampus
+description: Multi-university student platform (Flutter + Supabase).
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1        # state management / DI
+  go_router: ^14.2.0              # routing, auth-aware redirects, deep links
+  supabase_flutter: ^2.8.0        # auth, PostgREST, edge functions
+  google_fonts: ^6.2.1            # Inter (design system typeface)
+  intl: ^0.19.0                   # date/number formatting
+  file_picker: ">=8.1.2 <11.0.0"  # choose the transcript PDF (works on Android + web)
+  syncfusion_flutter_pdf: ">=27.1.48"  # read text from the PDF on the device (Syncfusion Community License)
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+flutter:
+  uses-material-design: true

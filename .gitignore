@@ -1,0 +1,9 @@
+.dart_tool/
+build/
+.env
+dart_defines.json
+supabase/.temp/
+*.iml
+.idea/
+.flutter-plugins-dependencies
+dart_defines.cloud.json

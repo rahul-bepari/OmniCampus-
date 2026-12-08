@@ -1,0 +1,99 @@
+Advisor Copy
+ID: 2012345 Time: 01-Jan-2026 12:00:00 PM
+Name: TEST STUDENT Major(s): Computer Science
+Address: 1 TEST ROAD, DHAKA 1200 Minor: Management Information Systems
+TEST LANE - 1200 THANA :TEST DIST :DHAKA
+Course Course Title Type Grade Course Credit Credit Earned Credit for GPA Grade Point
+SPRING 2023
+MAT104 Calculus and analytical geometry T F 3.00 0.00 0.00 0.00
+ENG101 English Listening And Speaking Skills A- 3.00 3.00 3.00 11.10
+CSC101L Lab for CSC101 C- 1.00 1.00 1.00 1.70
+PHY101L University Physics-I Lab B- 1.00 1.00 1.00 2.70
+PHY101 University Physics-I D 3.00 3.00 3.00 3.00
+CSC101 Introduction to Computer Programming C- 3.00 3.00 3.00 5.10
+Semester Total : 14.00 11.00 11.00 23.60
+GPA : 2.15
+SUMMER 1 2023
+CSE201 Discrete Mathematics T W 3.00 0.00 0.00 0.00
+MAT104 Calculus and analytical geometry R C- 3.00 3.00 3.00 5.10
+PHY102 University Physics-II A 3.00 3.00 3.00 12.00
+PHY102L University Physics-II Lab B+ 1.00 1.00 1.00 3.30
+Semester Total : 10.00 7.00 7.00 20.40
+GPA : 2.91
+AUTUMN 2023
+HEA101 Health and Society B+ 3.00 3.00 3.00 9.90
+CSE201 Discrete Mathematics R B+ 3.00 3.00 3.00 9.90
+CSE104L Lab work based on CSE 104 C+ 1.00 0.00 0.00 0.00
+CHI101 Elementary Chinese-I A 3.00 3.00 3.00 12.00
+CSE104 Electrical Circuit Analysis C+ 3.00 0.00 0.00 0.00
+Semester Total : 13.00 9.00 9.00 31.80
+GPA : 3.53
+SPRING 2024
+CSE204L Labwork based on CSE 204 C+ 1.00 1.00 1.00 2.30
+CSE204 Digital Logic Design C+ 3.00 3.00 3.00 6.90
+CSE203L Data Structure Lab T W 1.00 0.00 0.00 0.00
+CSE203 Data Structure T W 3.00 0.00 0.00 0.00
+ANT101 Introduction to Anthropology B+ 3.00 3.00 3.00 9.90
+Semester Total : 11.00 7.00 7.00 19.10
+GPA : 2.73
+SUMMER 1 2024
+CSE203L Data Structure Lab R C+ 1.00 1.00 1.00 2.30
+MAT212 Probability & Statistics for Science & A 3.00 3.00 3.00 12.00
+Engineering
+CSE203 Data Structure R C+ 3.00 3.00 3.00 6.90
+BLA101 Bangla Literature and Art A 3.00 3.00 3.00 12.00
+Semester Total : 10.00 10.00 10.00 33.20
+GPA : 3.32
+AUTUMN 2024
+CSE214 Computer Organization & Architecture B 3.00 3.00 3.00 9.00
+CSE211L Labwork based on CSE 211 B- 1.00 1.00 1.00 2.70
+CSE211 Algorithms B- 3.00 3.00 3.00 8.10
+ENG102 English Reading Skills B+ 3.00 3.00 3.00 9.90
+Semester Total : 10.00 10.00 10.00 29.70
+GPA : 2.97
+SPRING 2025
+MAT203 Linear Algebra- vectors and matrices D+ 3.00 3.00 3.00 3.90
+ENG105 Business English A- 3.00 3.00 3.00 11.10
+CSE213L Labwork based on CSE 213 T F 1.00 0.00 0.00 0.00
+Course Course Title Type Grade Course Credit Credit Earned Credit for GPA Grade Point
+CSE213 Object Oriented Programming T F 3.00 0.00 0.00 0.00
+CSE210L Labwork based on CSE 210 D 1.00 0.00 0.00 0.00
+CSE210 Electronics I D 3.00 0.00 0.00 0.00
+Semester Total : 14.00 6.00 6.00 15.00
+GPA : 2.50
+SUMMER 1 2025
+CSE426 Introduction to Robotics B+ 3.00 0.00 0.00 0.00
+CSE216L Labwork based on CSE 216 B+ 1.00 1.00 1.00 3.30
+CSE216 Microprocessor Interfacing & Assembly B+ 3.00 3.00 3.00 9.90
+Language
+CSE213L Labwork based on CSE 213 R C+ 1.00 1.00 1.00 2.30
+CSE213 Object Oriented Programming R C+ 3.00 3.00 3.00 6.90
+ACN201 Principles of Accounting A- 3.00 3.00 3.00 11.10
+Semester Total : 14.00 11.00 11.00 33.50
+GPA : 3.05
+AUTUMN 2025
+CSE303 Database Management D+ 3.00 3.00 3.00 3.90
+CSC301 Finite Automata and Computability D+ 3.00 3.00 3.00 3.90
+CSE303L Labwork based on CSE303 D+ 1.00 1.00 1.00 1.30
+LFE201 Live-in-Field Experience (Inter-Term Course) A 3.00 3.00 3.00 12.00
+MIS442 Management Information System B 3.00 3.00 3.00 9.00
+Semester Total : 13.00 13.00 13.00 30.10
+GPA : 2.32
+SPRING 2026
+CSC441 Instrumentation & measurements B+ 3.00 3.00 3.00 9.90
+CSE307 System Analysis and Design C 3.00 3.00 3.00 6.00
+CSE309 Web Application & Internet A- 3.00 3.00 3.00 11.10
+CSE315 Design of Operating System C 3.00 3.00 3.00 6.00
+Semester Total : 12.00 12.00 12.00 33.00
+GPA : 2.75
+SUMMER 1 2026
+MIS455 Web Applications and Internet B+ 3.00 3.00 3.00 9.90
+MAT301 Ordinary Diff Equations C 3.00 3.00 3.00 6.00
+CSC411 Compiler Construction C+ 3.00 3.00 3.00 6.90
+MIS441 Accounting Information Systems D+ 3.00 3.00 3.00 3.90
+Semester Total : 12.00 12.00 12.00 26.70
+GPA : 2.22
+Total Credits Attempted : 133.00
+Total Credits Earned : 108.00
+Total Grade Point : 296.10
+Cumulative GPA : 2.74
